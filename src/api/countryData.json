@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1430000000,
+    "area": 3287263,
+    "interestingFact": "India is the world's largest democracy."
+  },
+  {
+    "id": 2,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": 30500000,
+    "area": 147516,
+    "interestingFact": "Nepal is home to Mount Everest."
+  },
+  {
+    "id": 3,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 111000000,
+    "area": 1002450,
+    "interestingFact": "The Pyramids of Giza are one of the Seven Wonders."
+  },
+  {
+    "id": 4,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26500000,
+    "area": 7692024,
+    "interestingFact": "Australia has the Great Barrier Reef."
+  },
+  {
+    "id": 5,
+    "countryName": "Brazil",
+    "capital": "Brasilia",
+    "population": 203000000,
+    "area": 8515767,
+    "interestingFact": "Brazil has the Amazon Rainforest."
+  },
+  {
+    "id": 6,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 65000000,
+    "area": 551695,
+    "interestingFact": "France is the most visited country in the world."
+  },
+  {
+    "id": 7,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": 146000000,
+    "area": 17098242,
+    "interestingFact": "Russia is the largest country by land area."
+  },
+  {
+    "id": 8,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": 1410000000,
+    "area": 9596961,
+    "interestingFact": "China has one of the oldest civilizations."
+  }
+]
